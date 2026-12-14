@@ -1,1 +1,2 @@
-# mevent-contracts
+# Mevent Contracts
+Experimental noncustodial event commitment registry. Each sender can record one immutable nonzero root per batch ID. The registry emits chain ID, sender, batch ID and root. It does not verify blockchain receipts, validate delivery, register trusted operators, issue tokens, hold funds or implement staking/settlement. Never regard a submitted root as authenticated merely because it is on-chain. No deployment or address exists. Run forge test with Foundry.
